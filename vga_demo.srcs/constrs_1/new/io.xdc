@@ -1,0 +1,30 @@
+set_property PACKAGE_PIN H1 [get_ports red]
+set_property PACKAGE_PIN A15 [get_ports green]
+set_property PACKAGE_PIN B15 [get_ports blue]
+set_property PACKAGE_PIN J3 [get_ports hsync]
+set_property PACKAGE_PIN J1 [get_ports vsync]
+set_property IOSTANDARD LVCMOS33 [get_ports blue]
+set_property IOSTANDARD LVCMOS33 [get_ports green]
+set_property IOSTANDARD LVCMOS33 [get_ports hsync]
+set_property IOSTANDARD LVCMOS33 [get_ports red]
+set_property IOSTANDARD LVCMOS33 [get_ports vsync]
+
+set_property PACKAGE_PIN L17 [get_ports sys_clk]
+set_property IOSTANDARD LVCMOS33 [get_ports sys_clk]
+
+set_property BITSTREAM.GENERAL.COMPRESS TRUE [current_design]
+set_property BITSTREAM.CONFIG.CONFIGRATE 33 [current_design]
+set_property CONFIG_MODE SPIx4 [current_design]
+
+set_property PACKAGE_PIN U8 [get_ports down]
+set_property IOSTANDARD LVCMOS33 [get_ports down]
+set_property PACKAGE_PIN V8 [get_ports left]
+set_property IOSTANDARD LVCMOS33 [get_ports left]
+set_property PACKAGE_PIN U7 [get_ports right]
+set_property IOSTANDARD LVCMOS33 [get_ports right]
+set_property PACKAGE_PIN W7 [get_ports up]
+set_property IOSTANDARD LVCMOS33 [get_ports up]
+
+
+set_property PACKAGE_PIN B18 [get_ports reset]
+set_property IOSTANDARD LVCMOS33 [get_ports reset]
